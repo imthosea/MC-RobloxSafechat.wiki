@@ -1,7 +1,7 @@
 ### Config file
 The config file is located in the safechat folder under `<minecraft dir>/config/robloxsafechat/config.json`.  
 Usually, you shouldn't need to modify this file because there is an in-game settings GUI:  
-<img src="https://github.com/ItsThosea/RobloxSafechat/assets/104597976/0983a586-a022-4605-a466-04da03cd5be2" width="150"><p>
+<img src="https://github.com/TinyGamesCoding/MC-Safechat/assets/104597976/dd7c0c13-18f4-4c7f-97bd-9f4cd9892116" width="150"><p>
 
 The default values are as follows: 
 ```json
