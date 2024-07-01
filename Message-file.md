@@ -3,9 +3,9 @@ Unlike the config file, there is no GUI for this, so all modifications must be m
 
 Let's take a look at an example message config:
 <details>
-  <summary>Example config, yes it's weird I know</summary>
+  <summary>Example messages file</summary>
 
-  ```json
+```json
 {
   "type": "group",
   "array": [
@@ -64,9 +64,9 @@ And a group is defined like this:
   ]
 }
 ```
-*(Note that `name` is not required or read for the root group which is defined at the top of the messages file and contains all messages and groups.)*<p>
+*(Note that `name` is not required or read for the root group which is defined at the top of the messages file and contains all messages and groups in the first layer.)*<p>
 
-Now that you know that, understanding the example config at the beginning is pretty easy:  
+Now that you know that, understanding the example messages file shown at the beginning is pretty easy.  
 First, we define a chat:
 ```json
 {
@@ -81,8 +81,8 @@ next, we define a group with a single chat:
   "name": "Here's a group!",
   "array": [
     {
-	  "type": "chat",
-	  "chat": "This is inside the above group!"
+      "type": "chat",
+      "chat": "This is inside the above group!"
     }
   ]
 }
