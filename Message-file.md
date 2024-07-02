@@ -45,7 +45,7 @@ Let's take a look at an example message config:
 </details>
 
 This absolute mess results in this layout:  
-<img src="https://github.com/ItsThosea/RobloxSafechat/assets/104597976/aa2550ab-4901-4838-8283-8a6b7ee59773" width=400><p>
+<img src="https://github.com/TinyGamesCoding/MC-Safechat/assets/104597976/05c6b7df-f4a8-484e-aff5-82c24ed6c316" width=400><p>
 
 Let's break it down. A chat/text element is defined like this:
 ```json
@@ -107,4 +107,4 @@ and finally, we define a group that contains a group which has a single chat:
 }
 ```
 
-And now that you know how to use the messages file, customize your Minecraft Safechat however you want, medium, rare, or well done.
+And now that you know how to use the message file, customize it however you want, medium, rare, or well done.
