@@ -1,14 +1,15 @@
 ## Config file
 The config file is located in the safechat folder under `<minecraft dir>/config/robloxsafechat/config.json`.  
 Usually, you shouldn't need to modify this file because there is an in-game settings GUI:  
-<img src="https://github.com/ItsThosea/RobloxSafechat/assets/104597976/97888b93-d70a-4874-b2db-1a5d2913f776" width="150"><p>
+<img src="https://raw.githubusercontent.com/imthosea/MC-RobloxSafechat/refs/heads/assets/Wiki/1.png" width="250"><p>
 
-The default values are as follows: 
+The default config values are as follows: 
 ```json
 {
-  "config_version": 1,
+  "config_version": 2,
   "close_after_send": true,
   "opacity_multiplier": 1.0,
+  "selected_preset": "Default",
   "mouse_affects_opacity": true,
   "groups_are_also_texts": false,
   "chat_field_fill_affects_opacity": true,
@@ -20,6 +21,7 @@ The default values are as follows:
 }
 ```
 
+`selected_preset` - (2.0.0+) Changes your selected preset. Presets are located in `<minecraft dir>/config/robloxsafechat`. You can open the folder with a button in the config menu.  
 `scale` - self-explanatory. There are no boundary checks for reading from the JSON file, however I'd recommend you keep it between 0.4 and 1.3, bigger or smaller depending on your GUI scale.  
 `instantly_send` - If enabled, clicking a message will automatically send it as you in chat. If disabled, it will be pasted into your chat box like pasting your clipboard. Disable to prevent accidents.  
 `close_after_send` - If enabled, the safechat menu (not the entire chat menu!) will be closed after a chat or group is selected.  
