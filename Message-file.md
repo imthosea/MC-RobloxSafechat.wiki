@@ -1,9 +1,16 @@
 ## Messages file
-Unlike the config file, there is no GUI for this, so all modifications must be made in the file. The messages file is located in the safechat folder under `<minecraft dir>/config/robloxsafechat/messages.json`.
+Unlike the config file, there is no GUI for this, so all modifications must be made in the message file. The message files are located in the messages folder under `<minecraft dir>/config/robloxsafechat/messages`.
 
+Each JSON file in this folder is a preset, which is selectable in the settings menu.  
+The default ROBLOX safechat messages and Super Smash Bros Ultimate's battle chat messages are included by default, but can be modified or removed.
+
+When you have multiple message presets, it'll look like this in the settings menu.  
+<img src="https://raw.githubusercontent.com/imthosea/MC-RobloxSafechat/refs/heads/assets/Wiki/Messages/Presets/1.png" width=400>
+
+## Making new messages
 Let's take a look at an example message config:
 <details>
-  <summary>Example messages file</summary>
+  <summary><b>Example messages file<b></summary>
 
 ```json
 {
@@ -45,7 +52,7 @@ Let's take a look at an example message config:
 </details>
 
 This absolute mess results in this layout:  
-<img src="https://github.com/TinyGamesCoding/MC-Safechat/assets/104597976/05c6b7df-f4a8-484e-aff5-82c24ed6c316" width=400><p>
+<img src="https://raw.githubusercontent.com/imthosea/MC-RobloxSafechat/refs/heads/assets/Wiki/Messages/Groups/2.png" width=400>
 
 Let's break it down. A chat/text element is defined like this:
 ```json
@@ -107,4 +114,4 @@ and finally, we define a group that contains a group which has a single chat:
 }
 ```
 
-And now that you know how to use the message file, customize it however you want, medium, rare, or well done.
+And now that you know how to use the message file, you can customize it however you want, medium, rare, or well done.
